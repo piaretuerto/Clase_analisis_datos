@@ -8,3 +8,10 @@ if edad >= 18:
     print("eres mayor de edad")
 else:
     print("eres menor de edad")
+
+
+
+def suma (a, b):
+    return a + b
+
+print ( suma(5, 3))
